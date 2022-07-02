@@ -1,7 +1,24 @@
 ### Introduction to SQL Database
 
 ## Summary
+What is SQL??
+Structured Query Language (SQL) is a standardized programming language that is used to manage relational databases and perform various operations on the data in them.  
 
+SQL is used for the following:
+* modifying database table and index structures
+* adding, updating and deleting rows of data
+* retrieving subsets of information from within relational database management systems
+
+SQL commands are divided into several different types:
+* Data Definition Language 
+* Data Manipulation Language
+* Data Query Language 
+* Data Control Language 
+* Transaction Control Language 
+
+***
+
+Below are screenshots from the interactive tutorial for SQL @  [SQLBolt](https://sqlbolt.com/)
 
 <img width="372" alt="Screen Shot 2022-06-30 at 10 23 27 PM" src="https://user-images.githubusercontent.com/97761340/176979756-62b97f78-5439-41d1-910d-d3bec1b1308d.png">
 
